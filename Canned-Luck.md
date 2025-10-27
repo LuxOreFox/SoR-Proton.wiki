@@ -11,7 +11,7 @@ Canned Luck is a consumable item that grants the "Feelin' Lucky" status effect f
 	- Value: 60
 	- Stackable: Yes
 - Unlock
-	- Custom Character Point: 2
+	- Custom Character Points: 2
 
 # Mechanics
 The "Feelin' Lucky" status effect is applied forcibly, bypassing the "Electronic" trait.
