@@ -7,18 +7,19 @@ Canned Luck is a consumable item that grants the "Feelin' Lucky" status effect f
 # Statistics
 - Basic
 	- Type: Consumable
-	- Initial Quantity: 1
+	- Default Quantity: 1
 	- Value: 60
 	- Stackable: Yes
 - Unlock
 	- Custom Character Point: 2
 
 # Mechanics
-The status effect of Canned Luck is forcibly applied, which means it is not affected by the "Electronic" trait.
+The "Feelin' Lucky" status effect is applied forcibly, bypassing the "Electronic" trait.
 
-In the current version, Canned Luck is considered a "drug" by cop bots.
+In the current version, Canned Luck is considered a "drug" by Cop Bots.
 
 # Sources
-- Has a chance to be sold by drug dealers.
+- Has a chance to be sold by Drug Dealers.
 
 # Credits
+Named by "8864g".
